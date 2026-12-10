@@ -1,0 +1,1 @@
+window.CARTAS={normal:{},picante:{},familia:{},ninos:{},ninos9:{},ninos13:{},castigos:[],castigosPicante:[],FAMBLOCK:/$^/,BARONLY:/$^/,norm:a=>String(a).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9ñ ]/g,"").replace(/s+/g," ").trim()};
